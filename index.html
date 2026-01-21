@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAVASCRIPT PRACTICEC</title>
+</head>
+<body onload="myFunction()"> 
+    <h1>JavaScript Practice</h1>
+
+    <p id="P1" onmouseover="changeBgColor()">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nostrum est modi recusandae molestias ipsa vel? Ex explicabo debitis facere ad! Similique inventore alias asperiores quis sed ab culpa sequi nam! Lorem ipsum dolor, sit amet consectetur adipisicing elit. Saepe quia error reiciendis quidem soluta animi aliquam. Quisquam perspiciatis distinctio provident assumenda. Assumenda neque incidunt dicta officiis sequi ad libero veritatis.</p>
+
+    <p id="P2" ondblclick="doubleClickAlert()">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nostrum est modi recusandae molestias ipsa vel? Ex explicabo debitis facere ad! Similique inventore alias asperiores quis sed ab culpa sequi nam! Lorem ipsum dolor, sit amet consectetur adipisicing elit. Saepe quia error reiciendis quidem soluta animi aliquam. Quisquam perspiciatis distinctio provident assumenda. Assumenda neque incidunt dicta officiis sequi ad libero veritatis.</p>
+
+    <p id="P3">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nostrum est modi recusandae molestias ipsa vel? Ex explicabo debitis facere ad! Similique inventore alias asperiores quis sed ab culpa sequi nam! Lorem ipsum dolor, sit amet consectetur adipisicing elit. Saepe quia error reiciendis quidem soluta animi aliquam. Quisquam perspiciatis distinctio provident assumenda. Assumenda neque incidunt dicta officiis sequi ad libero veritatis.</p>
+
+    <p id="P4" onmousedown="PeekAboo()" style="color: white;">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nostrum est modi recusandae molestias ipsa vel? Ex explicabo debitis facere ad! Similique inventore alias asperiores quis sed ab culpa sequi nam! Lorem ipsum dolor, sit amet consectetur adipisicing elit. Saepe quia error reiciendis quidem soluta animi aliquam. Quisquam perspiciatis distinctio provident assumenda. Assumenda neque incidunt dicta officiis sequi ad libero veritatis.</p>
+
+    <script>
+        function myFunction() {
+            alert("Welcome to my page!");
+        }
+
+        function changeBgColor() {
+            document.getElementById("P1").style.backgroundColor = "lightblue";
+            document.getElementById("P3").style.backgroundColor = "lightblue";
+        }
+
+        function doubleClickAlert() {
+            alert("You double clicked the 2nd paragraph!");
+        }
+
+        function PeekAboo() {
+            document.getElementById("P4").style.color = "magenta";
+        }
+
+    </script>
+
+    
+
+</body>
+</html>
